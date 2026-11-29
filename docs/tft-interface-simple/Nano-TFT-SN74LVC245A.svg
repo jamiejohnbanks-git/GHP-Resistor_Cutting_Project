@@ -105,6 +105,6 @@
 <text x="218" y="255" font-family="Arial,sans-serif" font-size="2.7" font-weight="400" fill="#173145">TFT GND -&gt; common GND. VCC: regulated 5V, verify U1/J1 on TFT.</text>
 <text x="218" y="261" font-family="Arial,sans-serif" font-size="2.7" font-weight="400" fill="#173145">LED: leave open until current limiting/supply confirmed.</text>
 <text x="12" y="277" font-family="Arial,sans-serif" font-size="2.85" font-weight="400" fill="#173145">Leave TFT SDO/MISO, T_IRQ and SD-card pins open. Encoder/I2C devices unplugged. Power together; verify reset sequencing.</text>
-<text x="12" y="283" font-family="Arial,sans-serif" font-size="2.65" font-weight="400" fill="#173145">3.3V source: complete AP63203QWU-7 circuit or regulated module. Keep D5/D6, A0-A3 and D7-D12 on their existing motor functions.</text>
-<text x="12" y="291" font-family="Arial,sans-serif" font-size="2.65" font-weight="700" fill="#ad2935">RRC-TFT-002 Rev A | 26 Nov 2026 | New software-SPI map: replaces earlier hardware-SPI proposal | Confirm actual IC package markings.</text>
+<text x="12" y="283" font-family="Arial,sans-serif" font-size="2.65" font-weight="400" fill="#173145">3.3V source: verified MR PCB 5V -&gt; 3.3V linear-regulator module. AP63203QWU-7 not required. Existing motor pins unchanged.</text>
+<text x="12" y="291" font-family="Arial,sans-serif" font-size="2.65" font-weight="700" fill="#ad2935">RRC-TFT-002 Rev B | 30 Nov 2026 | New software-SPI map: replaces earlier hardware-SPI proposal | Confirm actual IC package markings.</text>
 </svg>

@@ -86,12 +86,12 @@ for j,s in enumerate(['Pin 14 -> Nano 5V; pins 7 (GND), 1 (/OE) -> GND.',
  'LED: leave open until current limiting/supply confirmed.']):txt(218,231+6*j,s,2.7)
 
 net('3V3','REGULATOR.3V3','U1.20','U1.1','C1.1')
-net('5V','NANO.5V','U2.14','U2.4','U2.10','U2.13','C2.1','R1.1','R2.1')
+net('5V','NANO.5V','U2.14','U2.4','U2.10','U2.13','C2.1','R1.1','R2.1','REGULATOR.IN')
 net('GND','NANO.GND','TFT.GND','REGULATOR.GND','U1.10','U1.19','U1.8','U1.9','C1.2','U2.7','U2.1','U2.5','U2.9','U2.12','C2.2')
 net('TFT_VCC_CONDITIONAL','REGULATED_5V.OUT','TFT.VCC')
 txt(12,277,'Leave TFT SDO/MISO, T_IRQ and SD-card pins open. Encoder/I2C devices unplugged. Power together; verify reset sequencing.',2.85)
-txt(12,283,'3.3V source: complete AP63203QWU-7 circuit or regulated module. Keep D5/D6, A0-A3 and D7-D12 on their existing motor functions.',2.65)
-txt(12,291,'RRC-TFT-002 Rev A | 26 Nov 2026 | New software-SPI map: replaces earlier hardware-SPI proposal | Confirm actual IC package markings.',2.65,RED,True)
+txt(12,283,'3.3V source: verified MR PCB 5V -> 3.3V linear-regulator module. AP63203QWU-7 not required. Existing motor pins unchanged.',2.65)
+txt(12,291,'RRC-TFT-002 Rev B | 30 Nov 2026 | New software-SPI map: replaces earlier hardware-SPI proposal | Confirm actual IC package markings.',2.65,RED,True)
 
 seen={}
 for n,pins in nets.items():

@@ -12,7 +12,7 @@ This is the latest software-SPI interface allocation. It preserves existing serv
 - C1/C2: 100nF bypass capacitors at the two buffer ICs.
 - TFT SDO/MISO, T_IRQ and SD-card pins are intentionally unused.
 - TFT power regulator/jumper, backlight current limiting, actual controller identities and startup sequencing remain physical checks. Do not close unverified backlight connections. Regulated 5V at TFT VCC follows the supplied seller specification; inspect onboard U1/J1 before powering.
-- 3.3V source is the complete selected AP63203QWU-7 circuit or a complete converter module, **not a bare IC wired as a module**. Never connect 5V to the LVC245A VCC pin. Power the interface together and check for unintended supply backfeed.
+- **Rev B power plan:** verified MR PCB 5V -> complete 5V-input / fixed 3.3V linear-regulator module (at least 100mA, required capacitors included) -> LVC245A pin 20 and DIR pin 1. Use ENCODER 5V pin 2/GND pin 1, or I2C 5V pin 1/GND pin 2. Verify actual labels, voltage and spare capacity. **AP63203QWU-7 is not required in this plan.** This does not approve the same rail for TFT/backlight load. Never connect 5V to LVC245A VCC. Power together and check for unintended backfeed.
 - The diagram shows logical pin functions with physical DIP pin numbers; it is not a top-view chip placement drawing. Locate pin 1 from the actual package notch/dot. Verify the part is LVC245A, not HC245/HCT245, and that the return buffer is AHCT125.
 
 For reproduction, run `python draw_diagram.py` with Python 3, ReportLab and Liberation Sans fonts installed. The script emits PDF, SVG and the explicit connection netlist next to itself; the PNG is a rendered preview.

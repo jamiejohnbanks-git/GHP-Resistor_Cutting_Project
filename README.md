@@ -6,7 +6,7 @@ Arduino Nano on the original MR Innovative controller PCB, with two MG90S cutter
 
 [Download the two-page technician handover (PDF)](docs/technician-handover/Technician-Handover.pdf?raw=true) · [Editable Word version](docs/technician-handover/Technician-Handover.docx?raw=true)
 
-Motor and TFT wiring, interface parts, power requirements and handback checks. No Arduino coding or firmware upload is included. Read with the companion interface diagram; unresolved physical checks are listed in the document.
+Rev B: buffer power now comes from verified MR board 5V through a small 3.3V linear-regulator module; AP63203QWU-7 is not required. TFT/backlight supply capacity still needs checking. Motor and TFT wiring, interface parts and handback checks. No Arduino coding or firmware upload is included. Read with the companion interface diagram; unresolved physical checks are listed in the document.
 
 ## Latest TFT interface diagram
 
