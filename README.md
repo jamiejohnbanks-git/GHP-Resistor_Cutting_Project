@@ -2,6 +2,12 @@
 
 Arduino Nano on the original MR Innovative controller PCB, with two MG90S cutter servos.
 
+## Technician handover — hardware only
+
+[Download the two-page technician handover (PDF)](docs/technician-handover/Technician-Handover.pdf?raw=true) · [Editable Word version](docs/technician-handover/Technician-Handover.docx?raw=true)
+
+Motor and TFT wiring, interface parts, power requirements and handback checks. No Arduino coding or firmware upload is included. Read with the companion interface diagram; unresolved physical checks are listed in the document.
+
 ## Latest TFT interface diagram
 
 [Download the SN74LVC245A software-SPI diagram (PDF)](docs/tft-interface-simple/Nano-TFT-SN74LVC245A.pdf?raw=true) · [View diagram and connection notes](docs/tft-interface-simple/README.md)
