@@ -2,6 +2,12 @@
 
 Arduino Nano on the original MR Innovative controller PCB, with two MG90S cutter servos.
 
+## Stepper 1 motor test
+
+[Download Arduino sketch ZIP](firmware/Stepper1Test.zip?raw=true) · [View sketch](firmware/Stepper1Test/Stepper1Test.ino) · [Upload and test instructions](firmware/Stepper1Test/README.md)
+
+Motor-only Serial Monitor test for the first A4988: DIR A0, STEP A1, shared ENABLE D12 via the EN link. Starts disabled; finite forward/reverse moves, adjustable slow pulse rate, stop/disable commands. Verify driver current setting, STEP pull-down values and hardware enable state before testing.
+
 ## Technician handover — hardware only
 
 [Download the two-page technician handover (PDF)](docs/technician-handover/Technician-Handover.pdf?raw=true) · [Editable Word version](docs/technician-handover/Technician-Handover.docx?raw=true)
